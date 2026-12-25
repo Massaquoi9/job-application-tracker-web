@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
-import Icon from "./Icon.jsx";
-import { NAV_ITEMS } from "../lib/navigation.js";
+import Icon from "../Icon";
+import { NAV_ITEMS } from "../../lib/navigation.js";
 import styles from "./Sidebar.module.css";
 
 export default function Sidebar() {

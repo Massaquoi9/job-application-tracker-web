@@ -16,9 +16,9 @@
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   height: 55px;
-  padding: 0 18px;
+  padding: 0 12px;
 }
 
 .logo {
@@ -34,7 +34,7 @@
 }
 
 .brandName {
-  font-size: 14px;
+  font-size: 13px;
   line-height: 17px;
   font-weight: 700;
 }

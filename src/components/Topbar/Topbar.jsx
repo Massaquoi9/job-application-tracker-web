@@ -1,4 +1,4 @@
-import Icon from "./Icon.jsx";
+import Icon from "../Icon";
 import styles from "./Topbar.module.css";
 
 export default function Topbar() {

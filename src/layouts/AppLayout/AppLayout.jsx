@@ -1,6 +1,6 @@
 import { Outlet } from "react-router-dom";
-import Sidebar from "../components/Sidebar.jsx";
-import Topbar from "../components/Topbar.jsx";
+import Sidebar from "../../components/Sidebar";
+import Topbar from "../../components/Topbar";
 import styles from "./AppLayout.module.css";
 
 export default function AppLayout() {

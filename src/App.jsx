@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import AppLayout from "./layouts/AppLayout.jsx";
+import AppLayout from "./layouts/AppLayout";
 import DashboardPage from "./pages/DashboardPage.jsx";
 import PlaceholderPage from "./pages/PlaceholderPage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
