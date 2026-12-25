@@ -1,0 +1,14 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding-top: 0;
+}
+
+.content {
+  padding: 0 18px 18px;
+}
