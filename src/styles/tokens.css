@@ -1,0 +1,33 @@
+:root {
+  /* brand */
+  --color-primary: #5b4de8;
+  --color-primary-strong: #4f46e5;
+  --color-primary-soft: #f3f0ff;
+
+  /* sidebar */
+  --color-sidebar-top: #0e1436;
+  --color-sidebar-bottom: #0a0f2c;
+  --color-sidebar-text: #c4c9e8;
+
+  /* surfaces and text */
+  --color-bg: #f6f7fd;
+  --color-surface: #ffffff;
+  --color-border: #eceefa;
+  --color-text: #1b1f3b;
+  --color-text-muted: #6b7194;
+
+  /* status colors (donut + pills) */
+  --status-applied: #4f46e5;
+  --status-review: #2ea0e6;
+  --status-interview: #8b5cf6;
+  --status-offer: #22b573;
+  --status-rejected: #f59e0b;
+
+  /* shape and layout */
+  --radius-card: 14px;
+  --radius-control: 8px;
+  --sidebar-width: 177px;
+  --shadow-card: 0 2px 12px rgba(80, 70, 200, 0.06);
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
